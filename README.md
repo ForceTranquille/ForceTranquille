@@ -7,7 +7,7 @@ rabi@forcetranquille:~$ cat a_propos.md
 ```
 
 Développeur **Full Stack** (analyste-programmeur) basé à **Sainte-Julienne, Lanaudière**.
-Je conçois des applications web robustes en **.NET 8 / ASP.NET Core** et **Angular 17**,
+Je conçois des applications web robustes en **.NET 10 / ASP.NET Core** et **Angular 21**,
 avec une architecture propre (Clean Architecture), des pipelines CI/CD et, de plus en plus, des **données et de l'IA**.
 
 Développeur **freelance** — j'aide les PME du Québec à moderniser leurs outils.
@@ -29,6 +29,7 @@ rabi@forcetranquille:~$ ls projets/ --vedette
 
 | Projet | Description | Stack |
 |---|---|---|
+| [**JobTracker-AI**](https://github.com/ForceTranquille/JobTracker-AI) | Suivi de candidatures avec IA : score de correspondance avec l'API Claude, CV adapté dans mon propre gabarit Word, veille d'offres quotidienne, radar d'embauche (entreprises qui recrutent, parcours de chaque démarche, contrats publics du SEAO) | .NET 10 · Clean Architecture · CQRS · EF Core · Angular 21 · API Claude · Docker · GitHub Actions |
 | [**HotelSolution**](https://github.com/ForceTranquille/HotelSolution-API) · [API](https://github.com/ForceTranquille/HotelSolution-API) + [interface](https://github.com/ForceTranquille/HotelSolution-Web) | Gestion hôtelière complète : réservations sans chevauchement, facturation, paiements, tableau de bord avec taux d'occupation réel | .NET 10 · Clean Architecture · EF Core · JWT · Angular 21 · MSTest |
 | [**observatoire_energie_qc**](https://github.com/ForceTranquille/observatoire_energie_qc) | Pipeline de données bout-en-bout : 5 sources (demande électrique, pannes Hydro-Québec, météo), Montréal vs Lanaudière | Python · Kafka (KRaft) · MongoDB · PostgreSQL · Power BI |
 | [**SaasSolution**](https://github.com/ForceTranquille/SaasSolution) | Base d'application SaaS : clients, abonnements et factures avec Stripe, webhooks, espace d'administration | .NET 10 · Clean Architecture · Stripe · JWT |
@@ -39,11 +40,13 @@ rabi@forcetranquille:~$ cat stack.json
 
 ```json
 {
-  "backend":  ["C#", ".NET 10", "ASP.NET Core", "ASP.NET 4.5", "Entity Framework", "Java", "Java EE", "Hibernate", "Python"],
-  "frontend": ["Angular", "MEAN", "JavaScript", "TypeScript", "Java Swing", "HTML/CSS"],
+  "backend":  ["C#", ".NET 10", "ASP.NET Core", "ASP.NET 4.5", "Entity Framework", "MediatR", "Java", "Java EE", "Hibernate", "Python"],
+  "frontend": ["Angular 21", "MEAN", "JavaScript", "TypeScript", "Java Swing", "HTML/CSS"],
+  "ia":       ["API Claude", "Intégration d'assistants IA"],
+  "devops":   ["Docker", "GitHub Actions", "Azure Bicep", "Azure DevOps"],
   "api":      ["REST", "SOAP", "WCF", "JWT", "Kafka"],
   "donnees":  ["SQL Server", "MySQL", "Oracle", "PostgreSQL", "MongoDB", "Power BI"],
-  "methodes": ["Scrum", "Kanban", "UML (IBM Rational)", "Azure DevOps", "CI/CD", "Git"],
+  "methodes": ["Scrum", "Kanban", "UML (IBM Rational)", "CI/CD", "Git"],
   "reseau":   ["Cisco CCNA"]
 }
 ```

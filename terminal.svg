@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" role="img" aria-label="Terminal bash : profil de Rabi Marhoum, développeur Full Stack .NET / Angular, données et IA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 494" width="820" height="494" role="img" aria-label="Terminal bash : profil de Rabi Marhoum, développeur Full Stack .NET / Angular, données et IA">
   <style>
     .bg { fill: #0d1117; }
     .bar { fill: #161b22; }
@@ -12,15 +12,15 @@
     .ttl { font-family: 'Segoe UI',Arial,sans-serif; font-size: 13px; fill: #8b949e; }
     .l { opacity: 0; animation: on 0.01s forwards; }
     @keyframes on { to { opacity: 1; } }
-    .cur { animation: blink 1s steps(1) infinite; animation-delay: 6.2s; opacity: 0; }
+    .cur { animation: blink 1s steps(1) infinite; animation-delay: 6.5s; opacity: 0; }
     @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
     .l1{animation-delay:.3s}.l2{animation-delay:.9s}.l3{animation-delay:1.5s}.l4{animation-delay:1.9s}
     .l5{animation-delay:2.2s}.l6{animation-delay:2.5s}.l7{animation-delay:3.1s}.l8{animation-delay:3.5s}
-    .l9{animation-delay:4.1s}.l10{animation-delay:4.5s}.l11{animation-delay:4.8s}.l12{animation-delay:5.4s}
-    .l13{animation-delay:5.8s}.l14{animation-delay:6.2s}
+    .l9{animation-delay:4.1s}.l10{animation-delay:4.5s}.l11{animation-delay:4.8s}.l12{animation-delay:5.1s}
+    .l13{animation-delay:5.7s}.l14{animation-delay:6.1s}.l15{animation-delay:6.5s}
   </style>
 
-  <rect class="bg" width="820" height="470" rx="10"/>
+  <rect class="bg" width="820" height="494" rx="10"/>
   <rect class="bar" width="820" height="36" rx="10"/>
   <rect class="bar" y="26" width="820" height="10"/>
   <circle cx="22" cy="18" r="6" fill="#ff5f56"/>
@@ -38,16 +38,17 @@
     <text class="l l6" x="20" y="200"><tspan class="warn">formation </tspan> AEC Solutions d'IA — Collège de Bois-de-Boulogne</text>
 
     <text class="l l7" x="20" y="234"><tspan class="p">rabi@forcetranquille</tspan><tspan class="dim">:</tspan><tspan class="path">~</tspan><tspan class="dim">$ </tspan><tspan class="c">ls stack/</tspan></text>
-    <text class="l l8" x="20" y="258"><tspan class="path">csharp  dotnet-8  aspnet-core  angular-17  sql-server  kafka  python  azure-devops</tspan></text>
+    <text class="l l8" x="20" y="258"><tspan class="path">csharp  dotnet-10  aspnet-core  angular-21  ef-core  sql-server  docker  kafka  python</tspan></text>
 
     <text class="l l9" x="20" y="292"><tspan class="p">rabi@forcetranquille</tspan><tspan class="dim">:</tspan><tspan class="path">~</tspan><tspan class="dim">$ </tspan><tspan class="c">ls projets/ --vedette</tspan></text>
-    <text class="l l10" x="20" y="316"><tspan class="acc">HotelSolution</tspan><tspan class="dim">            → API .NET 10 + Angular 21 · JWT · 13 tests</tspan></text>
-    <text class="l l11" x="20" y="340"><tspan class="acc">observatoire_energie_qc</tspan><tspan class="dim">  → Kafka · MongoDB · PostgreSQL · Power BI</tspan></text>
+    <text class="l l10" x="20" y="316"><tspan class="acc">JobTracker-AI</tspan><tspan class="dim">            → .NET 10 + Angular 21 · API Claude · CI · 560+ tests</tspan></text>
+    <text class="l l11" x="20" y="340"><tspan class="acc">HotelSolution</tspan><tspan class="dim">            → API .NET 10 + Angular 21 · JWT · 13 tests</tspan></text>
+    <text class="l l12" x="20" y="364"><tspan class="acc">observatoire_energie_qc</tspan><tspan class="dim">  → Kafka · MongoDB · PostgreSQL · Power BI</tspan></text>
 
-    <text class="l l12" x="20" y="374"><tspan class="p">rabi@forcetranquille</tspan><tspan class="dim">:</tspan><tspan class="path">~</tspan><tspan class="dim">$ </tspan><tspan class="c">cat services.txt</tspan></text>
-    <text class="l l13" x="20" y="398">Applications web .NET/Angular · APIs REST · Pipelines de données · Intégration IA</text>
+    <text class="l l13" x="20" y="398"><tspan class="p">rabi@forcetranquille</tspan><tspan class="dim">:</tspan><tspan class="path">~</tspan><tspan class="dim">$ </tspan><tspan class="c">cat services.txt</tspan></text>
+    <text class="l l14" x="20" y="422">Applications web .NET/Angular · APIs REST · Pipelines de données · Intégration IA</text>
 
-    <text class="l l14" x="20" y="432"><tspan class="p">rabi@forcetranquille</tspan><tspan class="dim">:</tspan><tspan class="path">~</tspan><tspan class="dim">$ </tspan></text>
-    <rect class="cur" x="268" y="420" width="9" height="16" fill="#c9d1d9"/>
+    <text class="l l15" x="20" y="456"><tspan class="p">rabi@forcetranquille</tspan><tspan class="dim">:</tspan><tspan class="path">~</tspan><tspan class="dim">$ </tspan></text>
+    <rect class="cur" x="268" y="444" width="9" height="16" fill="#c9d1d9"/>
   </g>
 </svg>
